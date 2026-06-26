@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="史迪奇主题个人作品集 - 界面设计期末大作业">
+  <title>STITCH — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Three.js Import Map -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%236BB5E0'/><text x='16' y='24' text-anchor='middle' font-size='20'>&#x1F916;</text></svg>">
+</head>
+<body data-page="home" class="is-loading">
+
+
+  <!-- Header -->
+  <header class="l-header">
+    <div class="l-header__inner">
+      <nav class="l-header__nav l-header__nav--left">
+        <div class="item">
+          <a href="projects.html" class="item__link">PROJECTS</a>
+        </div>
+        <div class="item">
+          <a href="about.html" class="item__link">ABOUT STITCH</a>
+        </div>
+      </nav>
+
+      <div class="l-header__logo">
+        <div class="logo">
+          <a href="index.html" aria-label="Home">
+            <!-- Stitch-inspired logo mark -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <ellipse cx="24" cy="26" rx="14" ry="13" fill="#F0EDE8"/>
+              <ellipse cx="16" cy="16" rx="7" ry="9" fill="#F0EDE8" transform="rotate(-15 16 16)"/>
+              <ellipse cx="32" cy="16" rx="7" ry="9" fill="#F0EDE8" transform="rotate(15 32 16)"/>
+              <ellipse cx="16" cy="16" rx="4.5" ry="6" fill="#6BB5E0" transform="rotate(-15 16 16)"/>
+              <ellipse cx="32" cy="16" rx="4.5" ry="6" fill="#6BB5E0" transform="rotate(15 32 16)"/>
+              <circle cx="19" cy="25" r="3.5" fill="#080808"/>
+              <circle cx="29" cy="25" r="3.5" fill="#080808"/>
+              <circle cx="20" cy="24" r="1" fill="#FFF"/>
+              <circle cx="30" cy="24" r="1" fill="#FFF"/>
+              <ellipse cx="24" cy="30" rx="2" ry="1.5" fill="#080808"/>
+              <path d="M21 32 Q24 35 27 32" stroke="#080808" stroke-width="1" fill="none"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="l-header__nav l-header__nav--right">
+        <div class="item">
+          <a href="playground.html" class="item__link">PLAYGROUND</a>
+        </div>
+        <div class="item">
+          <a href="contact.html" class="item__link">CONTACT</a>
+        </div>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <div class="l-header__menu-sp">
+        <div class="item">
+          <button class="item__link menu" type="button" aria-label="Menu" id="mobile-menu-btn">MENU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Loader -->
+  <div id="stitch-loader" aria-hidden="true">
+    <span class="loader-text">STITCH  STITCH</span>
+  </div>
+
+  <!-- Intro Counter -->
+  <div id="intro-counter" aria-hidden="true">
+    <span id="intro-counter__num">000</span>
+  </div>
+
+  <!-- Three.js WebGL container -->
+  <div id="webgl" aria-hidden="true"></div>
+
+  <!-- Main Content -->
+  <main class="l-main">
+    <div class="l-main__inner">
+      <section class="home-hero">
+        <h1 class="home-hero__title reveal-text" data-delay="0">
+          OHANA<br>MEANS<br>FAMILY
+        </h1>
+        <p class="home-hero__sub reveal-text" data-delay="1">
+          Experiment 626 — Stitch Portfolio
+        </p>
+
+        <!-- Scroll indicator -->
+        <div class="home-hero__scroll">
+          <span>SCROLL</span>
+          <div class="home-hero__scroll-line">
+            <div class="bar"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="l-footer">
+    <div class="l-inner">
+      <div class="footer-info">
+        <span>Experiment 626</span>
+      </div>
+      <div class="footer-sns">
+        <div class="footer-sns__item">
+          <a href="https://github.com" target="_blank" rel="noopener">GITHUB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/pixel-stitch.js"></script>
+  <script src="js/intro.js"></script>
+
+  <!-- SVG Stitch Character + Three.js Starfield -->
+  <script type="module" src="js/main.js"></script>
+
+  <!-- Reveal animation on scroll + scroll to projects -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Create page transition overlay
+      const transitionOverlay = document.createElement('div');
+      transitionOverlay.style.cssText = `
+        position:fixed;inset:0;z-index:99999;pointer-events:none;
+        background:var(--col-black);
+        opacity:0;transition:opacity 0.8s cubic-bezier(0.16,1,0.3,1);
+      `;
+      document.body.appendChild(transitionOverlay);
+
+      let canScroll = false;
+      let isTransitioning = false;
+
+      // Enable scroll-to-projects after intro completes
+      window.addEventListener('stitch-intro-complete', () => {
+        canScroll = true;
+      }, { once: true });
+
+      // Detect scroll down → go to projects
+      let wheelAccumulator = 0;
+      window.addEventListener('wheel', (e) => {
+        if (!canScroll || isTransitioning) return;
+        if (e.deltaY > 0) {
+          wheelAccumulator += e.deltaY;
+          if (wheelAccumulator > 80) {
+            isTransitioning = true;
+            transitionOverlay.style.opacity = '1';
+            setTimeout(() => {
+              window.location.href = 'projects.html';
+            }, 500);
+          }
+        } else {
+          wheelAccumulator = 0;
+        }
+      }, { passive: true });
+
+      // Reveal text elements on load
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+          }
+        });
+      }, { threshold: 0.2 });
+
+      document.querySelectorAll('.reveal-text').forEach(el => observer.observe(el));
+
+      setTimeout(() => {
+        document.querySelectorAll('.reveal-text[data-delay]').forEach(el => {
+          const delay = parseInt(el.dataset.delay) * 200;
+          setTimeout(() => el.classList.add('revealed'), delay + 1000);
+        });
+      }, 500);
+    });
+  </script>
+</body>
+</html>
