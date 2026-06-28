@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PLAYGROUND — 全部作品概览">
+  <title>PLAYGROUND — Stitch Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%236BB5E0'/><text x='16' y='24' text-anchor='middle' font-size='20'>&#x1F916;</text></svg>">
+
+  <style>
+    body.is-playground {
+      touch-action: auto;
+      overscroll-behavior: auto;
+    }
+    body.is-playground .l-main {
+      touch-action: auto;
+    }
+  </style>
+</head>
+<body data-page="other" class="is-playground">
+
+  <!-- Three.js WebGL container -->
+  <div id="webgl" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="l-header">
+    <div class="l-header__inner">
+      <nav class="l-header__nav l-header__nav--left">
+        <div class="item">
+          <a href="projects.html" class="item__link">PROJECTS</a>
+        </div>
+        <div class="item">
+          <a href="about.html" class="item__link">ABOUT STITCH</a>
+        </div>
+      </nav>
+      <div class="l-header__logo">
+        <div class="logo">
+          <a href="index.html" aria-label="Home">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <ellipse cx="24" cy="26" rx="14" ry="13" fill="#F0EDE8"/>
+              <ellipse cx="16" cy="16" rx="7" ry="9" fill="#F0EDE8" transform="rotate(-15 16 16)"/>
+              <ellipse cx="32" cy="16" rx="7" ry="9" fill="#F0EDE8" transform="rotate(15 32 16)"/>
+              <ellipse cx="16" cy="16" rx="4.5" ry="6" fill="#6BB5E0" transform="rotate(-15 16 16)"/>
+              <ellipse cx="32" cy="16" rx="4.5" ry="6" fill="#6BB5E0" transform="rotate(15 32 16)"/>
+              <circle cx="19" cy="25" r="3.5" fill="#080808"/>
+              <circle cx="29" cy="25" r="3.5" fill="#080808"/>
+              <circle cx="20" cy="24" r="1" fill="#FFF"/>
+              <circle cx="30" cy="24" r="1" fill="#FFF"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <nav class="l-header__nav l-header__nav--right">
+        <div class="item">
+          <a href="playground.html" class="item__link is-current">PLAYGROUND</a>
+        </div>
+        <div class="item">
+          <a href="contact.html" class="item__link">CONTACT</a>
+        </div>
+      </nav>
+      <div class="l-header__menu-sp">
+        <div class="item">
+          <button class="item__link menu" type="button" aria-label="Menu">MENU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="l-main">
+    <div class="l-main__inner">
+
+      <!-- === Page Hero === -->
+      <section class="pg-hero">
+        <div class="pg-hero__bg">
+          <div class="pg-hero__glow"></div>
+          <div class="pg-hero__glow pg-hero__glow--2"></div>
+        </div>
+        <h1 class="pg-hero__title">PLAYGROUND</h1>
+        <p class="pg-hero__sub">全部作品 · 视觉概览</p>
+      </section>
+
+      <!-- === Gallery === -->
+      <div class="pg-gallery">
+
+        <!-- Section: 响应式网站设计 -->
+        <section class="pg-section">
+          <div class="pg-section__header">
+            <span class="pg-section__num">01</span>
+            <h2 class="pg-section__title">响应式网站设计</h2>
+            <p class="pg-section__desc">史迪奇主题品牌响应式网站 · 完整交互体验</p>
+          </div>
+          <div class="pg-grid pg-grid--web">
+            <a class="pg-card pg-card--lg" href="响应式界面设计/index.html" target="_blank">
+              <img src="响应式界面设计/assets/images/stitch-hero.png" alt="史迪奇主视觉" loading="lazy">
+              <div class="pg-card__overlay">
+                <span class="pg-card__label">打开完整站点</span>
+              </div>
+            </a>
+            <a class="pg-card" href="响应式界面设计/index.html#section-meet" target="_blank">
+              <img src="响应式界面设计/assets/images/meet/card-destroyer.png" alt="角色档案" loading="lazy">
+            </a>
+            <a class="pg-card" href="响应式界面设计/index.html#section-origin" target="_blank">
+              <img src="响应式界面设计/assets/images/origin/origin-crash.jpg" alt="起源故事" loading="lazy">
+            </a>
+            <a class="pg-card" href="响应式界面设计/index.html#section-ohana" target="_blank">
+              <img src="响应式界面设计/assets/images/ohana/stitch-avatar.png" alt="欧哈纳" loading="lazy">
+            </a>
+            <a class="pg-card" href="响应式界面设计/index.html#section-gallery" target="_blank">
+              <img src="响应式界面设计/assets/images/gallery/funny-01.jpg" alt="画廊" loading="lazy">
+            </a>
+            <a class="pg-card" href="响应式界面设计/index.html#section-encounter" target="_blank">
+              <img src="响应式界面设计/assets/images/stitch-silhouette.png" alt="偶遇" loading="lazy">
+            </a>
+          </div>
+        </section>
+
+        <!-- Section: 游戏界面设计 -->
+        <section class="pg-section">
+          <div class="pg-section__header">
+            <span class="pg-section__num">02</span>
+            <h2 class="pg-section__title">游戏界面设计</h2>
+            <p class="pg-section__desc">游戏UI界面 · 沉浸式视觉体验</p>
+          </div>
+          <div class="pg-grid pg-grid--game">
+            <div class="pg-card pg-card--wide">
+              <img src="游戏界面设计/32817c9a3ebfdf74cbf21bbadc87adf3.jpg" alt="游戏界面1" loading="lazy">
+            </div>
+            <div class="pg-card">
+              <img src="游戏界面设计/32b01c9f7c0628a356ace251ee9a3674.jpg" alt="游戏界面2" loading="lazy">
+            </div>
+            <div class="pg-card">
+              <img src="游戏界面设计/3cfc2a48527b417c2d9e0cbaefa01b5e.jpg" alt="游戏界面3" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--wide">
+              <img src="游戏界面设计/7c4048d5f2f2d70070975ac8041007f7.jpg" alt="游戏界面4" loading="lazy">
+            </div>
+            <div class="pg-card">
+              <img src="游戏界面设计/c95022d7ed43124b610381067a0479a2.jpg" alt="游戏界面5" loading="lazy">
+            </div>
+            <div class="pg-card">
+              <img src="游戏界面设计/e4b2af0fed19a16a385b87201be28fd5.jpg" alt="游戏界面6" loading="lazy">
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: 品牌视觉设计 -->
+        <section class="pg-section">
+          <div class="pg-section__header">
+            <span class="pg-section__num">03</span>
+            <h2 class="pg-section__title">品牌视觉设计</h2>
+            <p class="pg-section__desc">品牌VI · Logo · 视觉识别系统</p>
+          </div>
+          <div class="pg-grid pg-grid--brand">
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/bffa3e1406f69f3448216fb131acb131.png" alt="品牌视觉" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/cf0f6cd36cd3e93ea1eca9bba426f1c2.png" alt="品牌视觉" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/449dffafa35314c11cad117330df0763.png" alt="品牌视觉" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/315d62952eaaa4ea2f3ea6013f330478.png" alt="品牌视觉" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/7e9906fc7265652a98e67b2185433f8c.png" alt="品牌视觉" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/652b6652e6f5814674cfb1e916fa19b3.png" alt="品牌视觉" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/93828d75f749230ef9d383d8b0009e74.png" alt="品牌视觉" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/a8d180a51887dd376215fdf77ffb4d71.png" alt="品牌视觉" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/af374a1215f10138da31e35d56dc5ff8.png" alt="品牌视觉" loading="lazy">
+            </div>
+            <div class="pg-card pg-card--tall">
+              <img src="品牌视觉/ebe314081fb02b7b1dfb4d8232ac75dd.png" alt="品牌视觉" loading="lazy">
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Lightbox -->
+      <div class="pg-lightbox" id="pg-lightbox">
+        <div class="pg-lightbox__backdrop"></div>
+        <button class="pg-lightbox__close" id="pg-lightbox-close" aria-label="关闭">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div class="pg-lightbox__body">
+          <img src="" alt="" id="pg-lightbox-img">
+        </div>
+        <div class="pg-lightbox__nav">
+          <button class="pg-lightbox__nav-btn" id="pg-lightbox-prev">‹</button>
+          <span class="pg-lightbox__counter" id="pg-lightbox-counter"></span>
+          <button class="pg-lightbox__nav-btn" id="pg-lightbox-next">›</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="l-footer">
+    <div class="l-inner">
+      <div class="footer-info"><span>Experiment 626</span></div>
+      <div class="footer-sns">
+        <div class="footer-sns__item"><a href="https://github.com" target="_blank" rel="noopener">GITHUB</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      // --- Staggered entrance animations ---
+      const sections = document.querySelectorAll('.pg-section');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      sections.forEach(s => observer.observe(s));
+
+      // --- Lightbox ---
+      const lightbox = document.getElementById('pg-lightbox');
+      const lbImg = document.getElementById('pg-lightbox-img');
+      const lbClose = document.getElementById('pg-lightbox-close');
+      const lbPrev = document.getElementById('pg-lightbox-prev');
+      const lbNext = document.getElementById('pg-lightbox-next');
+      const lbCounter = document.getElementById('pg-lightbox-counter');
+
+      let allImages = [];
+      let currentIdx = 0;
+
+      // Collect all pg-card images
+      document.querySelectorAll('.pg-card img').forEach((img, idx) => {
+        img.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const cards = document.querySelectorAll('.pg-card img');
+          allImages = Array.from(cards).map(i => i.src);
+          currentIdx = idx;
+          openLightbox(currentIdx);
+        });
+      });
+
+      function openLightbox(idx) {
+        lbImg.src = allImages[idx];
+        lbCounter.textContent = `${idx + 1} / ${allImages.length}`;
+        lightbox.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('is-open');
+        document.body.style.overflow = '';
+        setTimeout(() => { lbImg.src = ''; }, 300);
+      }
+
+      function prevImage() {
+        currentIdx = (currentIdx - 1 + allImages.length) % allImages.length;
+        lbImg.src = allImages[currentIdx];
+        lbCounter.textContent = `${currentIdx + 1} / ${allImages.length}`;
+      }
+
+      function nextImage() {
+        currentIdx = (currentIdx + 1) % allImages.length;
+        lbImg.src = allImages[currentIdx];
+        lbCounter.textContent = `${currentIdx + 1} / ${allImages.length}`;
+      }
+
+      lbClose.addEventListener('click', closeLightbox);
+      lbPrev.addEventListener('click', prevImage);
+      lbNext.addEventListener('click', nextImage);
+
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox || e.target.classList.contains('pg-lightbox__backdrop')) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('is-open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') prevImage();
+        if (e.key === 'ArrowRight') nextImage();
+      });
+
+      // --- Fullscreen image on pg-card click (non-link) ---
+      document.querySelectorAll('.pg-card').forEach(card => {
+        const link = card.closest('a');
+        if (link) return; // skip linked cards (responsive web section)
+        card.addEventListener('click', (e) => {
+          // Find the image in this card
+          const img = card.querySelector('img');
+          if (!img) return;
+          const cards = document.querySelectorAll('.pg-card img');
+          allImages = Array.from(cards).map(i => i.src);
+          currentIdx = Array.from(cards).indexOf(img);
+          openLightbox(currentIdx);
+        });
+      });
+
+    });
+  </script>
+</body>
+</html>

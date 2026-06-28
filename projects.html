@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PROJECTS — 设计作业展示">
+  <title>PROJECTS — Stitch Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Three.js Import Map -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%236BB5E0'/><text x='16' y='24' text-anchor='middle' font-size='20'>&#x1F916;</text></svg>">
+</head>
+<body data-page="projects">
+
+  <!-- Three.js WebGL container -->
+  <div id="webgl" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="l-header">
+    <div class="l-header__inner">
+      <nav class="l-header__nav l-header__nav--left">
+        <div class="item">
+          <a href="projects.html" class="item__link is-current">PROJECTS</a>
+        </div>
+        <div class="item">
+          <a href="about.html" class="item__link">ABOUT STITCH</a>
+        </div>
+      </nav>
+      <div class="l-header__logo">
+        <div class="logo">
+          <a href="index.html" aria-label="Home">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <ellipse cx="24" cy="26" rx="14" ry="13" fill="#F0EDE8"/>
+              <ellipse cx="16" cy="16" rx="7" ry="9" fill="#F0EDE8" transform="rotate(-15 16 16)"/>
+              <ellipse cx="32" cy="16" rx="7" ry="9" fill="#F0EDE8" transform="rotate(15 32 16)"/>
+              <ellipse cx="16" cy="16" rx="4.5" ry="6" fill="#6BB5E0" transform="rotate(-15 16 16)"/>
+              <ellipse cx="32" cy="16" rx="4.5" ry="6" fill="#6BB5E0" transform="rotate(15 32 16)"/>
+              <circle cx="19" cy="25" r="3.5" fill="#080808"/>
+              <circle cx="29" cy="25" r="3.5" fill="#080808"/>
+              <circle cx="20" cy="24" r="1" fill="#FFF"/>
+              <circle cx="30" cy="24" r="1" fill="#FFF"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <nav class="l-header__nav l-header__nav--right">
+        <div class="item">
+          <a href="playground.html" class="item__link">PLAYGROUND</a>
+        </div>
+        <div class="item">
+          <a href="contact.html" class="item__link">CONTACT</a>
+        </div>
+      </nav>
+      <div class="l-header__menu-sp">
+        <div class="item">
+          <button class="item__link menu" type="button" aria-label="Menu">MENU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="l-main">
+    <div class="l-main__inner">
+
+      <!-- ============ Page Hero Banner ============ -->
+      <section class="page-hero projects-hero">
+        <div class="page-hero__bg">
+          <div class="page-hero__glow"></div>
+          <div class="page-hero__glow page-hero__glow--2"></div>
+        </div>
+        <div class="page-hero__stitch" id="proj-stitch">
+          <div class="page-hero__stitch-inner">
+            <img src="史迪奇背景图.png" alt="史迪奇" class="page-hero__stitch-img" id="proj-stitch-img">
+          </div>
+        </div>
+        <h1 class="page-hero__title">PROJECTS</h1>
+        <p class="page-hero__sub">设计作品集 · 展示界面设计的探索与实践</p>
+        <div class="page-hero__scroll">
+          <span>SCROLL</span>
+          <div class="page-hero__scroll-line"><div class="bar"></div></div>
+        </div>
+      </section>
+
+      <!-- ============ Projects Content ============ -->
+      <div class="page-wrapper">
+        <div class="page-content">
+          <section class="projects-section">
+            <div class="l-inner" style="width:100%">
+              <h1 class="sr-only">PROJECTS — 设计作业展示</h1>
+
+              <!-- List header with ambient decoration -->
+              <div class="projects-list-header">
+                <div class="projects-list-header__bg"></div>
+                <p class="projects-list-header__intro">点击下方分类查看详细作品展示</p>
+              </div>
+
+              <ul class="projects-list" id="projects-list">
+                <!-- Project 01 -->
+                <li class="projects-list__item" style="--item-color:#6BB5E0;--item-color2:#3A7CA5;">
+                  <a href="#project-ui" data-project="ui">
+                    <span class="projects-list__no">01</span>
+                    <span class="projects-list__title">界面<br>设计</span>
+                    <div class="projects-list__thumb">
+                      <img src="响应式界面设计/assets/images/stitch-hero.png" alt="" loading="lazy"
+                           onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#6BB5E0,#3A7CA5)'">
+                    </div>
+                    <div class="projects-list__glow"></div>
+                  </a>
+                </li>
+
+                <!-- Project 02 -->
+                <li class="projects-list__item" style="--item-color:#E890A0;--item-color2:#6BB5E0;">
+                  <a href="#project-motion" data-project="motion">
+                    <span class="projects-list__no">02</span>
+                    <span class="projects-list__title">游戏<br>界面</span>
+                    <div class="projects-list__thumb">
+                      <img src="游戏界面设计/32817c9a3ebfdf74cbf21bbadc87adf3.jpg" alt="" loading="lazy"
+                           onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#E890A0,#6BB5E0)'">
+                    </div>
+                    <div class="projects-list__glow"></div>
+                  </a>
+                </li>
+
+                <!-- Project 03 -->
+                <li class="projects-list__item" style="--item-color:#3A7CA5;--item-color2:#A3D9F7;">
+                  <a href="#project-visual" data-project="visual">
+                    <span class="projects-list__no">03</span>
+                    <span class="projects-list__title">品牌<br>视觉</span>
+                    <div class="projects-list__thumb">
+                      <img src="品牌视觉/bffa3e1406f69f3448216fb131acb131.png" alt="" loading="lazy"
+                           onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#3A7CA5,#A3D9F7)'">
+                    </div>
+                    <div class="projects-list__glow"></div>
+                  </a>
+                </li>
+              </ul>
+
+              <!-- Project details (expandable sections) -->
+              <div class="project-details" style="margin-top:6rem;">
+
+                <!-- ======= 01 · 界面设计 ======= -->
+                <div id="project-ui-detail" class="project-detail" style="display:none;">
+
+                  <!-- Overview -->
+                  <div class="project-overview">
+                    <div class="project-overview__header">
+                      <p class="about-content__label">OVERVIEW</p>
+                      <h2 class="project-overview__title">界面设计<br>史迪奇主题网站</h2>
+                    </div>
+                    <div class="project-overview__content">
+                      <div class="project-overview__grid">
+                        <div class="project-overview__card">
+                          <span class="project-overview__tag">项目说明</span>
+                          <p class="project-overview__text">
+                            以迪士尼角色史迪奇为主题的品牌响应式网站。采用纯前端技术构建，
+                            包含撕纸交互相遇页、照片堆叠角色档案、横向滚动起源故事、欧哈纳情感升华及画廊五大板块。
+                            全程无框架依赖，纯 HTML/CSS/JavaScript 实现。
+                          </p>
+                        </div>
+                        <div class="project-overview__card">
+                          <span class="project-overview__tag">特色交互</span>
+                          <p class="project-overview__text">
+                            撕纸揭示动效 / 鼠标视差 / 打字机效果 / 照片点击展开 / 横向滑动叙事 / 滚动渐入
+                          </p>
+                        </div>
+                        <div class="project-overview__card">
+                          <span class="project-overview__tag">技术栈</span>
+                          <p class="project-overview__text">HTML5 / CSS3 / JavaScript / 响应式设计 / 纯前端</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 作品展示 - 大图展示区（仿视频产品落地页效果） -->
+                  <p class="about-content__label">作品展示</p>
+
+                  <!-- 展示项 1: 偶遇 - 撕纸交互 -->
+                  <div class="showcase-item">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-wrap">
+                        <img src="响应式界面设计/assets/images/stitch-hero.png" alt="史迪奇主视觉"
+                             onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#6BB5E0,#3A7CA5)';this.parentElement.innerHTML+='<span style=position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-space-mono);font-size:0.6rem;color:#fff;letter-spacing:.1em;>STITCH HERO</span>'">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">SECTION I</span>
+                      <h3 class="showcase-item__title">偶遇 · 撕纸揭示</h3>
+                      <p class="showcase-item__desc">
+                        模拟纸张撕裂的交互效果，鼠标悬停时纸片随光标偏移，点击"揭开看看"按钮触发三阶段撕裂动画，
+                        逐渐显露出隐藏的史迪奇主视觉。配合鼠标视差、浮动纸屑粒子和打字机效果，营造神秘的初次邂逅氛围。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 展示项 2: 认识 - 照片堆叠 -->
+                  <div class="showcase-item showcase-item--reverse">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-grid">
+                        <img src="响应式界面设计/assets/images/meet/card-destroyer.png" alt="破坏王"
+                             onerror="this.style.display='none'">
+                        <img src="响应式界面设计/assets/images/meet/card-elvis.png" alt="猫王粉丝"
+                             onerror="this.style.display='none'">
+                        <img src="响应式界面设计/assets/images/meet/card-guardian.png" alt="忠诚守护"
+                             onerror="this.style.display='none'">
+                        <img src="响应式界面设计/assets/images/meet/card-ohana.png" alt="欧哈纳"
+                             onerror="this.style.display='none'">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">SECTION II</span>
+                      <h3 class="showcase-item__title">认识 · 照片堆叠</h3>
+                      <p class="showcase-item__desc">
+                        四张角色卡片以错落角度堆叠排版，悬停放大并显示详细描述。
+                        模拟真实照片散落桌面的效果，带有胶片质感边框和胶带装饰，
+                        点击照片可展开详细角色档案。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 展示项 3: 起源 - 横向滑动 -->
+                  <div class="showcase-item">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-wrap">
+                        <img src="响应式界面设计/assets/images/origin/origin-lab.jpg" alt="起源故事"
+                             onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#3A7CA5,#6BB5E0)'">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">SECTION III</span>
+                      <h3 class="showcase-item__title">起源 · 横向叙事</h3>
+                      <p class="showcase-item__desc">
+                        横向滑动的时间线叙事结构，从强霸博士的实验室到夏威夷的相遇，
+                        六个章节讲述史迪奇从实验品626到拥有家人的蜕变故事。
+                        底部圆点进度条可快速跳转章节。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 展示项 4: 欧哈纳 + 画廊 -->
+                  <div class="showcase-item showcase-item--reverse">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-wrap">
+                        <img src="响应式界面设计/assets/images/ohana/stitch-avatar.png" alt="欧哈纳"
+                             onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#E890A0,#6BB5E0)'">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">SECTION IV & V</span>
+                      <h3 class="showcase-item__title">欧哈纳 · 画廊</h3>
+                      <p class="showcase-item__desc">
+                        "欧哈纳就是家人"——情感升华板块展示史迪奇与莉萝的双人主题卡片。
+                        画廊板块以错落照片墙形式展示12张趣味生活照，
+                        点击照片有弹跳反馈，整体氛围温馨治愈。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 现场演示 -->
+                  <p class="about-content__label" style="margin-top:4rem;">现场演示</p>
+                  <div style="margin-bottom:2rem;">
+                    <button class="embed-preview-btn" data-preview="responsive">
+                      <span>▶ 打开全屏预览</span>
+                    </button>
+                    <span style="font-family:var(--font-space-mono);font-size:0.625rem;opacity:0.4;margin-left:1rem;">在弹窗中完整体验网站交互</span>
+                  </div>
+                  <div class="embed-container">
+                    <iframe src="响应式界面设计/index.html" title="响应式网站设计预览" loading="lazy"></iframe>
+                  </div>
+
+                </div><!-- /project-ui-detail -->
+
+                <!-- ======= 02 · 游戏界面设计 ======= -->
+                <div id="project-motion-detail" class="project-detail" style="display:none;">
+
+                  <!-- Overview -->
+                  <div class="project-overview">
+                    <div class="project-overview__header">
+                      <p class="about-content__label">OVERVIEW</p>
+                      <h2 class="project-overview__title">游戏界面<br>设计</h2>
+                    </div>
+                    <div class="project-overview__content">
+                      <div class="project-overview__grid">
+                        <div class="project-overview__card">
+                          <span class="project-overview__tag">项目说明</span>
+                          <p class="project-overview__text">
+                            结合游戏视觉风格与交互体验的界面设计作品。涵盖游戏主界面、战斗场景、
+                            角色面板、商城系统等核心游戏UI模块。注重沉浸感与操作流畅度的平衡，
+                            运用霓虹光效、粒子动效及动态过渡打造富有张力的视觉体验。
+                          </p>
+                        </div>
+                        <div class="project-overview__card">
+                          <span class="project-overview__tag">设计重点</span>
+                          <p class="project-overview__text">
+                            氛围营造 / 信息层级 / 色彩构成 / 动态反馈 / 品牌融合
+                          </p>
+                        </div>
+                        <div class="project-overview__card">
+                          <span class="project-overview__tag">工具</span>
+                          <p class="project-overview__text">Figma / Photoshop / Illustrator</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 作品展示 -->
+                  <p class="about-content__label">作品展示</p>
+
+                  <!-- 展示项 1: 主界面 -->
+                  <div class="showcase-item">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-wrap">
+                        <img src="游戏界面设计/32817c9a3ebfdf74cbf21bbadc87adf3.jpg" alt="游戏主界面" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">GAME UI · I</span>
+                      <h3 class="showcase-item__title">主界面设计</h3>
+                      <p class="showcase-item__desc">
+                        游戏主界面采用深色渐变背景搭配霓虹光效，中心聚焦式布局引导玩家视线。
+                        特色光晕动态背景配合粒子特效，营造沉浸式科幻氛围。
+                        按钮系统采用自发光材质设计，悬停时有流光反馈。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 展示项 2: 战斗场景 -->
+                  <div class="showcase-item showcase-item--reverse">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-wrap">
+                        <img src="游戏界面设计/32b01c9f7c0628a356ace251ee9a3674.jpg" alt="战斗场景" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">GAME UI · II</span>
+                      <h3 class="showcase-item__title">战斗场景界面</h3>
+                      <p class="showcase-item__desc">
+                        战斗HUD设计强调信息层级与实时反馈。血条采用渐变分段式设计，
+                        技能图标带有冷却动态遮罩。伤害数字弹出特效与屏幕震动反馈
+                        增强打击感。整体色调偏冷，突出战斗紧张氛围。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 展示项 3: 角色系统 -->
+                  <div class="showcase-item">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-wrap">
+                        <img src="游戏界面设计/3cfc2a48527b417c2d9e0cbaefa01b5e.jpg" alt="角色系统" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">GAME UI · III</span>
+                      <h3 class="showcase-item__title">角色与系统界面</h3>
+                      <p class="showcase-item__desc">
+                        角色面板采用非对称卡片布局，配合微妙的悬浮视差效果。
+                        属性数值以视觉化进度条呈现，装备栏位带稀有度光效边框。
+                        整体界面兼顾信息密度与视觉通透感。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 展示项 4: 特色界面 -->
+                  <div class="showcase-item showcase-item--reverse">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-grid showcase-item__img-grid--2x2">
+                        <img src="游戏界面设计/7c4048d5f2f2d70070975ac8041007f7.jpg" alt="界面4" loading="lazy">
+                        <img src="游戏界面设计/c95022d7ed43124b610381067a0479a2.jpg" alt="界面5" loading="lazy">
+                        <img src="游戏界面设计/e4b2af0fed19a16a385b87201be28fd5.jpg" alt="界面6" loading="lazy">
+                        <div class="showcase-item__img-grid-more">+ 更多</div>
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">GAME UI · IV</span>
+                      <h3 class="showcase-item__title">更多界面展示</h3>
+                      <p class="showcase-item__desc">
+                        商城系统、活动页面、设置面板等附属界面同样延续核心设计语言。
+                        统一的光效系统、字体层级和色彩体系贯穿所有界面，
+                        确保玩家在不同页面间切换时体验一致。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Section divider -->
+                  <div class="section-divider">
+                    <span class="section-divider__icon">◆</span>
+                  </div>
+
+                </div>
+
+                <!-- ======= 03 · 品牌视觉 ======= -->
+                <div id="project-visual-detail" class="project-detail" style="display:none;">
+
+                  <!-- Overview -->
+                  <!-- Overview -->
+                  <div class="project-overview">
+                    <div class="project-overview__header">
+                      <p class="about-content__label">OVERVIEW</p>
+                      <h2 class="project-overview__title">品牌视觉<br>设计</h2>
+                    </div>
+                    <div class="project-overview__content">
+                      <div class="project-overview__grid">
+                        <div class="project-overview__card">
+                          <span class="project-overview__tag">项目说明</span>
+                          <p class="project-overview__text">
+                            以品牌视觉识别为核心的系列设计作品。包含品牌LOGO设计、VI视觉系统、
+                            宣传物料及应用延展。通过统一的色彩体系、字体规范与视觉语言，
+                            构建完整且具有辨识度的品牌形象。
+                          </p>
+                        </div>
+                        <div class="project-overview__card">
+                          <span class="project-overview__tag">设计范畴</span>
+                          <p class="project-overview__text">
+                            Logo设计 / 色彩规范 / 字体系统 / 应用延展 / 品牌手册
+                          </p>
+                        </div>
+                        <div class="project-overview__card">
+                          <span class="project-overview__tag">工具</span>
+                          <p class="project-overview__text">Illustrator / Photoshop / InDesign</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 作品展示 -->
+                  <p class="about-content__label">作品展示</p>
+
+                  <!-- 展示项 1: Logo设计 -->
+                  <div class="showcase-item">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-grid showcase-item__img-grid--brand">
+                        <img src="品牌视觉/bffa3e1406f69f3448216fb131acb131.png" alt="LOGO" loading="lazy">
+                        <img src="品牌视觉/cf0f6cd36cd3e93ea1eca9bba426f1c2.png" alt="LOGO延展" loading="lazy">
+                        <img src="品牌视觉/449dffafa35314c11cad117330df0763.png" alt="LOGO规范" loading="lazy">
+                        <img src="品牌视觉/315d62952eaaa4ea2f3ea6013f330478.png" alt="LOGO应用" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">BRAND · I</span>
+                      <h3 class="showcase-item__title">品牌标识设计</h3>
+                      <p class="showcase-item__desc">
+                        以品牌核心价值为出发点，设计具有辨识度与延展性的标志系统。
+                        包含主LOGO、辅助图形、黑白稿及多种应用场景下的适配方案。
+                        标志造型兼顾现代感与品牌调性，确保在不同媒介中保持一致的视觉表达。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 展示项 2: VI系统 -->
+                  <div class="showcase-item showcase-item--reverse">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-grid showcase-item__img-grid--brand">
+                        <img src="品牌视觉/7e9906fc7265652a98e67b2185433f8c.png" alt="VI规范" loading="lazy">
+                        <img src="品牌视觉/652b6652e6f5814674cfb1e916fa19b3.png" alt="色彩规范" loading="lazy">
+                        <img src="品牌视觉/93828d75f749230ef9d383d8b0009e74.png" alt="字体规范" loading="lazy">
+                        <img src="品牌视觉/a8d180a51887dd376215fdf77ffb4d71.png" alt="应用规范" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">BRAND · II</span>
+                      <h3 class="showcase-item__title">视觉识别系统</h3>
+                      <p class="showcase-item__desc">
+                        建立完整的品牌VI规范体系，包括色彩系统（主色、辅助色、功能色）、
+                        字体层级、间距规则及组合规范。确保品牌视觉在不同场景下的
+                        统一性与灵活性，为品牌资产的长期积累奠定基础。
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 展示项 3: 应用延展 -->
+                  <div class="showcase-item">
+                    <div class="showcase-item__visual">
+                      <div class="showcase-item__img-grid showcase-item__img-grid--brand">
+                        <img src="品牌视觉/af374a1215f10138da31e35d56dc5ff8.png" alt="应用延展1" loading="lazy">
+                        <img src="品牌视觉/ebe314081fb02b7b1dfb4d8232ac75dd.png" alt="应用延展2" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="showcase-item__info">
+                      <span class="showcase-item__tag">BRAND · III</span>
+                      <h3 class="showcase-item__title">应用延展</h3>
+                      <p class="showcase-item__desc">
+                        品牌视觉在实际场景中的多样化应用展示，包括名片、信封、包装、
+                        数字媒体及环境导视等。每个应用场景都在保持品牌识别统一性的同时，
+                        针对媒介特性进行适配优化，展现品牌系统的实用性与延展力。
+                      </p>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div><!-- /project-details -->
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Fullscreen Preview Modal -->
+  <div class="preview-modal" id="preview-modal">
+    <div class="preview-modal__backdrop"></div>
+    <div class="preview-modal__header">
+      <span class="preview-modal__title">史迪奇主题网站 · 现场演示</span>
+      <button class="preview-modal__close" id="preview-modal-close" aria-label="关闭预览">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="preview-modal__body">
+      <iframe src="" id="preview-iframe" title="网站预览"></iframe>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="l-footer">
+    <div class="l-inner">
+      <div class="footer-info"><span>Experiment 626</span></div>
+      <div class="footer-sns">
+        <div class="footer-sns__item"><a href="https://github.com" target="_blank" rel="noopener">GITHUB</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+
+  <!-- Projects interactivity + animations -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const items = document.querySelectorAll('.projects-list__item a');
+      const details = document.querySelectorAll('.project-detail');
+
+      items.forEach(item => {
+        item.addEventListener('click', (e) => {
+          e.preventDefault();
+          const project = item.dataset.project;
+          items.forEach(i => i.classList.remove('is-active'));
+          item.classList.add('is-active');
+          details.forEach(d => d.style.display = 'none');
+          const detail = document.getElementById(`project-${project}-detail`);
+          if (detail) {
+            const isVisible = detail.style.display === 'block';
+            detail.style.display = isVisible ? 'none' : 'block';
+            if (!isVisible) {
+              detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              // Trigger entrance animations when detail opens
+              setTimeout(() => { revealShowcaseItems(detail); }, 100);
+            }
+          }
+        });
+      });
+
+      // --- Scroll+Entrance Reveal for Showcase Items ---
+      function revealShowcaseItems(container) {
+        const items = container.querySelectorAll('.showcase-item');
+        items.forEach((item, i) => {
+          item.style.opacity = '0';
+          item.style.transform = 'translateY(40px)';
+          setTimeout(() => {
+            item.style.transition = 'opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1)';
+            item.style.opacity = '1';
+            item.style.transform = 'translateY(0)';
+          }, 150 + i * 150);
+        });
+      }
+
+      // Watch for detail visibility changes
+      const detailObserver = new MutationObserver(() => {
+        details.forEach(d => {
+          if (d.style.display === 'block') {
+            revealShowcaseItems(d);
+          }
+        });
+      });
+      details.forEach(d => detailObserver.observe(d, { attributes: true, attributeFilter: ['style'] }));
+
+      // Page hero parallax
+      const stitchInner = document.getElementById('proj-stitch');
+      if (stitchInner) {
+        let tx = 0, ty = 0, cx = 0, cy = 0;
+        document.addEventListener('mousemove', (e) => {
+          tx = ((e.clientX / window.innerWidth) - 0.5) * 12;
+          ty = ((e.clientY / window.innerHeight) - 0.5) * -12;
+        });
+        function anim() {
+          cx += (tx - cx) * 0.05;
+          cy += (ty - cy) * 0.05;
+          stitchInner.style.transform = `translate(${cx}px, ${cy}px)`;
+          requestAnimationFrame(anim);
+        }
+        anim();
+      }
+
+      // --- 3D Tilt on showcase images ---
+      document.querySelectorAll('.showcase-item__img-wrap').forEach(wrap => {
+        wrap.addEventListener('mousemove', (e) => {
+          const rect = wrap.getBoundingClientRect();
+          const x = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+          const y = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+          wrap.style.transform = `perspective(1000px) rotateX(${y * -4}deg) rotateY(${x * 4}deg) scale(1.02)`;
+          // Dynamic shadow
+          wrap.style.boxShadow = `${x * 10}px ${y * 10}px 30px rgba(0,0,0,0.4)`;
+        });
+        wrap.addEventListener('mouseleave', () => {
+          wrap.style.transform = '';
+          wrap.style.boxShadow = '';
+          wrap.style.transition = 'transform 0.5s ease-out, box-shadow 0.5s ease-out';
+          setTimeout(() => { wrap.style.transition = ''; }, 500);
+        });
+      });
+
+      // --- DRAMATIC FLOATING PARTICLES ---
+      const particleContainer = document.createElement('div');
+      particleContainer.style.cssText = 'position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden;';
+      document.body.appendChild(particleContainer);
+
+      // Create 30 particles that continuously float upward
+      const particles = [];
+      for (let i = 0; i < 30; i++) {
+        const p = document.createElement('div');
+        const size = 2 + Math.random() * 4;
+        const isBlue = Math.random() > 0.4;
+        const x = Math.random() * 100;
+        const delay = Math.random() * 8;
+        const dur = 6 + Math.random() * 8;
+        p.style.cssText = `
+          position:absolute;width:${size}px;height:${size}px;
+          background:${isBlue ? 'rgba(107,181,224,0.7)' : 'rgba(255,255,255,0.25)'};
+          border-radius:50%;left:${x}%;bottom:-10px;
+          box-shadow: 0 0 ${size * 3}px ${isBlue ? 'rgba(107,181,224,0.4)' : 'rgba(255,255,255,0.1)'};
+          animation: particleRise ${dur}s ease-in ${delay}s infinite;
+        `;
+        particleContainer.appendChild(p);
+        particles.push(p);
+      }
+
+      // --- MOUSE GLOW (bigger, more visible) ---
+      const cursorGlow = document.createElement('div');
+      cursorGlow.style.cssText = `
+        position:fixed;pointer-events:none;z-index:9998;
+        width:350px;height:350px;border-radius:50%;
+        background:radial-gradient(circle,rgba(107,181,224,0.08) 0%,rgba(107,181,224,0.03) 30%,transparent 70%);
+        transform:translate(-50%,-50%);
+        transition:left 0.15s ease-out, top 0.15s ease-out;
+      `;
+      document.body.appendChild(cursorGlow);
+
+      document.addEventListener('mousemove', (e) => {
+        cursorGlow.style.left = e.clientX + 'px';
+        cursorGlow.style.top = e.clientY + 'px';
+      });
+
+      // --- PROJECT LIST ITEMS: hover glow effect ---
+      document.querySelectorAll('.projects-list__item').forEach(item => {
+        const link = item.querySelector('a');
+        item.addEventListener('mousemove', (e) => {
+          const rect = item.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width;
+          item.style.setProperty('--mouse-x', x);
+        });
+      });
+
+      // --- Fullscreen Preview Modal ---
+      const modal = document.getElementById('preview-modal');
+      const iframe = document.getElementById('preview-iframe');
+      const closeBtn = document.getElementById('preview-modal-close');
+
+      if (modal && iframe && closeBtn) {
+        document.querySelectorAll('.embed-preview-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            if (btn.dataset.preview === 'responsive') {
+              iframe.src = '响应式界面设计/index.html';
+            }
+            modal.classList.add('is-open');
+            document.body.style.overflow = 'hidden';
+          });
+        });
+
+        function closeModal() {
+          modal.classList.remove('is-open');
+          document.body.style.overflow = '';
+          setTimeout(() => { iframe.src = ''; }, 400);
+        }
+
+        closeBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal || e.target.classList.contains('preview-modal__backdrop')) {
+            closeModal();
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+        });
+      }
+    });
+  </script>
+</body>
+</html>
